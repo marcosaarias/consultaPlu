@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+
+{% block title %}Consulta de PLU{% endblock %}
+
+{% block content %}
+
+<section class="consulta-card">
+
+    <h2>Consulta de códigos PLU</h2>
+
+    <p class="subtitle">
+        Seleccione la sucursal e ingrese el código del artículo.
+    </p>
+
+    <form id="formConsulta">
+
+        <div class="form-group">
+            <label for="sucursal">Sucursal</label>
+
+            <select id="sucursal" required>
+                <option value="">Seleccione una sucursal</option>
+
+                {% for sucursal in sucursales %}
+                    <option value="{{ sucursal.codigo }}">
+                        {{ sucursal.codigo }} - {{ sucursal.nombre }}
+                    </option>
+                {% endfor %}
+
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="codigo">Código del artículo</label>
+
+            <input
+                type="text"
+                id="codigo"
+                placeholder="Ingrese el código"
+                maxlength="6"
+                inputmode="numeric"
+                pattern="[0-9]{1,6}"
+                autocomplete="off"
+                required
+            >
+        </div>
+
+        <div class="actions">
+
+            <button type="submit" id="btnConsultar"
+                    class="btn-primary">
+                Consultar PLU
+            </button>
+
+            <button type="button" id="btnLimpiar"
+                    class="btn-secondary">
+                Limpiar
+            </button>
+
+        </div>
+
+    </form>
+
+    <div id="mensaje" role="status" aria-live="polite"
+         class="mensaje" hidden></div>
+
+    <section id="resultado" class="resultado" hidden>
+
+        <span class="resultado-estado">
+            Código encontrado
+        </span>
+
+        <p class="resultado-label">PLU ASOCIADO</p>
+
+        <div id="pluResultado" class="plu-numero"></div>
+
+        <button type="button" id="btnCopiar"
+                class="btn-secondary">
+            Copiar PLU
+        </button>
+
+        <div class="resultado-detalle">
+
+            <div>
+                <span>Sucursal</span>
+                <strong id="sucursalResultado"></strong>
+            </div>
+
+            <div>
+                <span>Código del artículo</span>
+                <strong id="codigoResultado"></strong>
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+
+{% endblock %}

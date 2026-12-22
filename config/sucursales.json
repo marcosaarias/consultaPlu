@@ -1,0 +1,115 @@
+{
+    "CO01": {
+        "nombre": "Comodin 01",
+        "ip_env": "IP_CO01_TXKRETZ"
+    },
+    "CO02": {
+        "nombre": "Comodin 02",
+        "ip_env": "IP_CO02_TXKRETZ"
+    },
+    "CO04": {
+        "nombre": "Comodin 04",
+        "ip_env": "IP_CO04_TXKRETZ"
+    },
+    "CO05": {
+        "nombre": "Comodin 05",
+        "ip_env": "IP_CO05_TXKRETZ"
+    },
+    "CO06": {
+        "nombre": "Comodin 06",
+        "ip_env": "IP_CO06_TXKRETZ"
+    },
+    "CO07": {
+        "nombre": "Comodin 07",
+        "ip_env": "IP_CO07_TXKRETZ"
+    },
+    "CO08": {
+        "nombre": "Comodin 08",
+        "ip_env": "IP_CO08_TXKRETZ"
+    },
+    "CO09": {
+        "nombre": "Comodin 09",
+        "ip_env": "IP_CO09_TXKRETZ"
+    },
+    "CO10": {
+        "nombre": "Comodin 10",
+        "ip_env": "IP_CO10_TXKRETZ"
+    },
+    "CO11": {
+        "nombre": "Comodin 11",
+        "ip_env": "IP_CO11_TXKRETZ"
+    },
+    "CO12": {
+        "nombre": "Comodin 12 ",
+        "ip_env": "IP_CO12_TXKRETZ"
+    },
+    "CO14": {
+        "nombre": "Comodin 14",
+        "ip_env": "IP_CO14_TXKRETZ"
+    },
+    "CO15": {
+        "nombre": "Comodin 15",
+        "ip_env": "IP_CO15_TXKRETZ"
+    },
+    "CO16": {
+        "nombre": "Comodin 16",
+        "ip_env": "IP_CO16_TXKRETZ"
+    },
+    "CO17": {
+        "nombre": "Comodin 17",
+        "ip_env": "IP_CO17_TXKRETZ"
+    },
+    "CO18": {
+        "nombre": "Comodin 18",
+        "ip_env": "IP_CO18_TXKRETZ"
+    },
+    "CO19": {
+        "nombre": "Comodin 19",
+        "ip_env": "IP_CO19_TXKRETZ"
+    },
+    "CO20": {
+        "nombre": "Comodin 20",
+        "ip_env": "IP_CO20_TXKRETZ"
+    },
+    "CO21": {
+        "nombre": "Comodin 21",
+        "ip_env": "IP_CO21_TXKRETZ"
+    },
+    "CO22": {
+        "nombre": "Comodin 22",
+        "ip_env": "IP_CO22_TXKRETZ"
+    },
+    "CO23": {
+        "nombre": "Comodin 23",
+        "ip_env": "IP_CO23_TXKRETZ"
+    },
+    "CO24": {
+        "nombre": "Comodin 24",
+        "ip_env": "IP_CO24_TXKRETZ"
+    }, 
+    "CO25": {
+        "nombre": "Comodin 25",
+        "ip_env": "IP_CO25_TXKRETZ"
+    },
+    "CO26": {
+        "nombre": "Comodin 26",
+        "ip_env": "IP_CO26_TXKRETZ"
+    },
+    "CO27": {
+        "nombre": "Comodin 27",
+        "ip_env": "IP_CO27_TXKRETZ"
+    },
+    "CO28": {
+        "nombre": "Comodin 28",
+        "ip_env": "IP_CO28_TXKRETZ"
+    },
+    "CO29": {
+        "nombre": "Comodin 07",
+        "ip_env": "IP_CO29_TXKRETZ"
+    },
+    "MA02": {
+        "nombre": "Mayor 02",
+        "ip_env": "IP_MA02_TXKRETZ"
+    }
+
+}

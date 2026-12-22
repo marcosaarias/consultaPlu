@@ -1,0 +1,36 @@
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Bases de datos
+*.db
+*.DB
+*.sqlite
+*.sqlite3
+*.s3db
+
+# Archivos de balanzas
+*.csv
+
+# Logs
+*.log
+logs/
+
+# Configuración local
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.bak
